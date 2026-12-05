@@ -58,45 +58,29 @@
   <div class="wrap page__grid">
     <div>
       <h1>Inscrição no curso</h1>
-      <p class="lead">Preencha seus dados e confirme. Leva menos de um minuto.</p>
+      <p class="lead">Escolha seu plano para continuar com a inscrição.</p>
       <ul class="ticks"><li>Acesso por 12 meses</li><li>Aulas no celular ou no computador</li><li>7 dias de garantia</li></ul>
     </div>
-    <form class="form" method="post" data-validate data-static novalidate>
-      <div class="hp" aria-hidden="true"><label for="f-site">Deixe em branco</label><input id="f-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+    <div class="form signup-checkout">
       <fieldset class="field pick"><legend>Plano</legend>
         <div class="pick__grid">
-          <label class="pick__opt"><input type="radio" name="plano" value="essencial" data-label="Essencial, R$ 47" required aria-describedby="f-plano-err">
+          <label class="pick__opt"><input type="radio" name="plano" value="essencial" data-label="Essencial, R$ 47" checked>
             <span class="pick__mark" aria-hidden="true"></span>
             <span class="pick__name">Essencial</span><span class="pick__price">R$ 47</span>
             <span class="pick__desc">Módulos 1 a 4</span></label>
-          <label class="pick__opt pick__opt--top"><input type="radio" name="plano" value="completo" data-label="Completo, R$ 97" required aria-describedby="f-plano-err" checked>
+          <label class="pick__opt pick__opt--top"><input type="radio" name="plano" value="completo" data-label="Completo, R$ 97">
             <span class="pick__mark" aria-hidden="true"></span>
             <span class="pick__name">Completo</span><span class="pick__price">R$ 97</span>
             <span class="pick__desc">Os 6 módulos, Discord e análise da sua partida</span>
             <span class="pick__tag">Mais completo</span></label>
-        </div>
-        <p class="field__error" id="f-plano-err" hidden>Escolha um dos dois planos.</p></fieldset>
-      <div class="field"><label for="f-nome">Nome</label>
-        <input id="f-nome" name="nome" type="text" autocomplete="name" required maxlength="120" aria-describedby="f-nome-err">
-        <p class="field__error" id="f-nome-err" hidden>Escreva seu nome.</p></div>
-      <div class="field"><label for="f-email">E-mail</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="f-email-err">
-        <p class="field__error" id="f-email-err" hidden>Escreva um e-mail com @, como nome@exemplo.com.</p></div>
-      <div class="field"><label for="f-whats">WhatsApp</label>
-        <input id="f-whats" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="(13) 99999-9999" aria-describedby="f-whats-err">
-        <p class="field__error" id="f-whats-err" hidden>Escreva seu WhatsApp com DDD.</p></div>
-      <div class="field field--check">
-        <label class="check"><input id="f-aceite" name="aceite" type="checkbox" value="sim" required aria-describedby="f-aceite-err">
-          <span>Li e aceito a <a href="privacidade.html">política de privacidade</a>. Meus dados servem só para liberar o acesso ao curso.</span></label>
-        <p class="field__error" id="f-aceite-err" hidden>Para continuar, aceite a política de privacidade.</p></div>
-      <noscript><p class="form__status">Ative o JavaScript do navegador para enviar a inscrição.</p></noscript>
-      <p class="form__status" role="status" data-form-status></p>
-      <button class="btn btn--blue btn--lg btn--block" type="submit">Confirmar inscrição</button>
-      <p class="form__note">Depois de confirmar, você vê o resumo do pedido (ou segue para o pagamento, se o link do plano estiver configurado).</p>
-    </form>
+        </div></fieldset>
+      <a class="btn btn--blue btn--lg btn--block signup-checkout__essential" href="https://pay.kiwify.com.br/qrSA7gk">Continuar com Essencial</a>
+      <a class="btn btn--blue btn--lg btn--block signup-checkout__complete" href="https://pay.kiwify.com.br/J4h8RVp">Continuar com Completo</a>
+      <p class="form__note">Você vai preencher seus dados e pagar no checkout da Kiwify.</p>
+    </div>
   </div>
 </main>
-<script src="assets/js/config.js"></script>
+
 <footer class="end">
   <div class="wrap end__foot">
     <a class="brand" href="index.html" aria-label="Kauezera, início">
