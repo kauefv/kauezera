@@ -659,3 +659,6 @@ html.menu-open { overflow: hidden; }
 .course-replay .match-replay { margin-block-start: 0; }
 
 .who__preview { margin-block-start: 24px; }
+
+.signup-checkout:has(input[value="essencial"]:checked) .signup-checkout__complete,
+.signup-checkout:has(input[value="completo"]:checked) .signup-checkout__essential { display: none; }
